@@ -1,0 +1,49 @@
+{
+    "common": {
+        "home": "Home",
+        "cart": "Cart",
+        "orders": "My Orders",
+        "search": "Search",
+        "account": "Account",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "deliveryFee": "Delivery Fee",
+        "orderNow": "Order Now",
+        "addToCart": "Add to Cart",
+        "viewDetails": "View Details",
+        "back": "Back",
+        "close": "Close",
+        "confirm": "Confirm",
+        "cancel": "Cancel"
+    },
+    "home": {
+        "deliverTo": "DELIVER TO",
+        "searchPlaceholder": "Find msmen, harcha...",
+        "categories": "Categories",
+        "all": "All",
+        "ourMenu": "Our Menu",
+        "featuredRestaurants": "Featured Restaurants",
+        "min": "min",
+        "welcome": "Welcome",
+        "bestBreakfast": "Best Moroccan Breakfast"
+    },
+    "product": {
+        "outOfStock": "OUT OF STOCK",
+        "status": {
+            "PENDING": "Pending",
+            "PREPARING": "Preparing",
+            "READY": "Ready",
+            "ON_THE_WAY": "On the Way",
+            "DELIVERED": "Delivered",
+            "CANCELLED": "Cancelled"
+        }
+    },
+    "restaurant": {
+        "menu": "Menu",
+        "noProducts": "No products available at the moment",
+        "rating": "Rating",
+        "deliveryTime": "Delivery Time",
+        "notFound": "Restaurant not found",
+        "goHome": "Go Home"
+    }
+}

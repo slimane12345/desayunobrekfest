@@ -1,0 +1,7 @@
+{
+  "name": "Desayuno - Moroccan Breakfast Delivery",
+  "description": "A comprehensive delivery platform featuring an Admin Dashboard, Client App, and Driver Interface with a luxury Moroccan aesthetic.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Desayuno</string>
+    <string name="title_activity_main">Desayuno</string>
+    <string name="package_name">com.desayuno.app</string>
+    <string name="custom_url_scheme">com.desayuno.app</string>
+</resources>

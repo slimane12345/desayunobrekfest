@@ -1,0 +1,49 @@
+{
+    "common": {
+        "home": "الرئيسية",
+        "cart": "السلة",
+        "orders": "طلباتي",
+        "search": "بحث",
+        "account": "الحساب",
+        "total": "المجموع",
+        "subtotal": "المجموع الفرعي",
+        "deliveryFee": "رسوم التوصيل",
+        "orderNow": "اطلب الآن",
+        "addToCart": "أضف للسلة",
+        "viewDetails": "عرض التفاصيل",
+        "back": "رجوع",
+        "close": "إغلاق",
+        "confirm": "تأكيد",
+        "cancel": "إلغاء"
+    },
+    "home": {
+        "deliverTo": "التوصيل إلى",
+        "searchPlaceholder": "ابحث عن مسمن، حرشة...",
+        "categories": "الفئات",
+        "all": "الكل",
+        "ourMenu": "قائمتنا",
+        "featuredRestaurants": "مطاعم مميزة",
+        "min": "دقيقة",
+        "welcome": "مرحباً",
+        "bestBreakfast": "أفضل فطور مغربي"
+    },
+    "product": {
+        "outOfStock": "غير متوفر",
+        "status": {
+            "PENDING": "قيد الانتظار",
+            "PREPARING": "قيد التحضير",
+            "READY": "جاهز",
+            "ON_THE_WAY": "في الطريق",
+            "DELIVERED": "تم التوصيل",
+            "CANCELLED": "ملغي"
+        }
+    },
+    "restaurant": {
+        "menu": "القائمة",
+        "noProducts": "لا توجد منتجات متاحة حالياً",
+        "rating": "التقييم",
+        "deliveryTime": "وقت التوصيل",
+        "notFound": "المطعم غير موجود",
+        "goHome": "العودة للرئيسية"
+    }
+}

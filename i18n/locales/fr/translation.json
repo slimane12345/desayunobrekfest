@@ -1,0 +1,49 @@
+{
+    "common": {
+        "home": "Accueil",
+        "cart": "Panier",
+        "orders": "Mes Commandes",
+        "search": "Rechercher",
+        "account": "Compte",
+        "total": "Total",
+        "subtotal": "Sous-total",
+        "deliveryFee": "Frais de livraison",
+        "orderNow": "Commander maintenant",
+        "addToCart": "Ajouter au panier",
+        "viewDetails": "Voir les détails",
+        "back": "Retour",
+        "close": "Fermer",
+        "confirm": "Confirmer",
+        "cancel": "Annuler"
+    },
+    "home": {
+        "deliverTo": "LIVRER À",
+        "searchPlaceholder": "Trouver msmen, harcha...",
+        "categories": "Catégories",
+        "all": "Tout",
+        "ourMenu": "Notre Menu",
+        "featuredRestaurants": "Restaurants en vedette",
+        "min": "min",
+        "welcome": "Bienvenue",
+        "bestBreakfast": "Meilleur petit-déjeuner marocain"
+    },
+    "product": {
+        "outOfStock": "RUPTURE DE STOCK",
+        "status": {
+            "PENDING": "En attente",
+            "PREPARING": "En préparation",
+            "READY": "Prêt",
+            "ON_THE_WAY": "En route",
+            "DELIVERED": "Livré",
+            "CANCELLED": "Annulé"
+        }
+    },
+    "restaurant": {
+        "menu": "Menu",
+        "noProducts": "Aucun produit disponible pour le moment",
+        "rating": "Note",
+        "deliveryTime": "Temps de livraison",
+        "notFound": "Restaurant non trouvé",
+        "goHome": "Retour à l'accueil"
+    }
+}
